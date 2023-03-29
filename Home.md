@@ -1,4 +1,4 @@
-# atebitsy let's you color all components of the Twitter app (v8.49 & iOS 15 and above) on iOS (Jailbroken) & (Non Jailbroken) Devices (Lower versions of Twitter and iOS are NOT supported!!
+# atebitsy let's you color all components of the Twitter app
 
 # Version Support (Lower versions of Twitter and iOS are NOT supported!!)
 * Twitter app (v8.49)
