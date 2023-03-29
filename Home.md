@@ -7,6 +7,8 @@
 # Supported Platforms
 * Twitter 8.49+
 * iOS 15.0+
+* Jailbroken
+* Sideloaded
 
 # FAQ
 
